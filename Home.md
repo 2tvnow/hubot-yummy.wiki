@@ -1,6 +1,6 @@
 Welcome to the hubot-yummy wiki!
 
-**Redis**
+# Redis
 redistogo
 https://elements.heroku.com/addons/redistogo
 http://redistogo.com/
