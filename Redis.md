@@ -1,4 +1,3 @@
-# Redis
 redistogo  
 https://elements.heroku.com/addons/redistogo  
 http://redistogo.com/  
