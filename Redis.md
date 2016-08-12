@@ -6,5 +6,8 @@ http://redistogo.com/
 https://github.com/MSOpenTech/Redis  
 redis for window
 
-redis 指令
+redis 指令 
 http://redis.io/commands
+
+node redis 
+https://github.com/NodeRedis/node_redis
