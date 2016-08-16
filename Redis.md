@@ -10,4 +10,10 @@ redis 指令
 http://redis.io/commands
 
 node redis 
-https://github.com/NodeRedis/node_redis
+https://github.com/NodeRedis/node_redis   
+
+# redis 指令 常用
+  
+**scan**   
+http://redis.io/commands/scan   
+
