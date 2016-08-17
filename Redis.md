@@ -25,6 +25,9 @@ http://redis.io/commands/scan
 **incr**    
 http://redis.io/commands/incr  
 
+**set**   
+http://redis.io/commands/set   
+
 **get**   
 http://redis.io/commands/get 
 
