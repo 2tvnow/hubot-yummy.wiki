@@ -1,15 +1,16 @@
 redistogo  
-https://elements.heroku.com/addons/redistogo  
+https://elements.heroku.com/addons/redistogo     
+
+目前使用免費方案   
 http://redistogo.com/  
-目前使用免費方案
 
-https://github.com/MSOpenTech/Redis  
-redis for window
+redis for window   
+https://github.com/MSOpenTech/Redis    
 
-redis 指令 
+redis 指令    
 http://redis.io/commands
 
-node redis 
+node redis    
 https://github.com/NodeRedis/node_redis   
 
 RDB  
