@@ -44,6 +44,4 @@ http://redis.io/commands/hmget
 http://redis.io/commands/hget   
 
 **hgetall**   
-http://redis.io/commands/set   
-
-
+http://redis.io/commands/hgetall
