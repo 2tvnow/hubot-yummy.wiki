@@ -12,6 +12,7 @@ http://redis.io/commands
 
 node redis    
 https://github.com/NodeRedis/node_redis   
+https://www.sitepoint.com/using-redis-node-js/     
 
 RDB  
 http://redisbook.readthedocs.io/en/latest/internal/rdb.html   
