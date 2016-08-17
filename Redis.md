@@ -22,6 +22,6 @@ http://redisbook.readthedocs.io/en/latest/internal/rdb.html
 **scan**   
 http://redis.io/commands/scan   
 
-**incr**
+**incr**    
 http://redis.io/commands/incr  
 
