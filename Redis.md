@@ -43,3 +43,7 @@ http://redis.io/commands/hmget
 **hget**   
 http://redis.io/commands/hget   
 
+**hgetall**   
+http://redis.io/commands/set   
+
+
