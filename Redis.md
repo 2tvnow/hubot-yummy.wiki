@@ -12,6 +12,9 @@ http://redis.io/commands
 node redis 
 https://github.com/NodeRedis/node_redis   
 
+RDB  
+http://redisbook.readthedocs.io/en/latest/internal/rdb.html   
+
 # redis 指令 常用
   
 **scan**   
