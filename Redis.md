@@ -25,3 +25,18 @@ http://redis.io/commands/scan
 **incr**    
 http://redis.io/commands/incr  
 
+**get**   
+http://redis.io/commands/get 
+
+**hmset**   
+http://redis.io/commands/hmset   
+
+**hset**   
+http://redis.io/commands/hset   
+
+**hmget**    
+http://redis.io/commands/hmget   
+
+**hget**   
+http://redis.io/commands/hget   
+
